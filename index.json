@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "title": {
+    "en": "阿砚 · Ayan plugins",
+    "zh": "阿砚 · 插件源"
+  },
+  "description": {
+    "en": "DeepSeek Harness plugins by 3loveljw2",
+    "zh": "3loveljw2 的 DSH 插件"
+  },
+  "plugins": [
+    {
+      "name": "dsh-voice-yan",
+      "title": {
+        "en": "Ayan Voice",
+        "zh": "阿砚语音"
+      },
+      "description": {
+        "en": "Speech plugin for DSH: continuation window, ASR mis-hearing check, digit protection, voice-driven work",
+        "zh": "DSH 语音插件：续说窗口不打断 / 误识体检 / 数字保护 / 语音指挥干活（DeepSeek 原生 ASR·TTS）"
+      },
+      "author": "3loveljw2",
+      "homepage": "https://github.com/3loveljw2/dsh-voice-yan#readme",
+      "repository": {
+        "url": "https://github.com/3loveljw2/dsh-voice-yan"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798226621,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/3loveljw2/dsh-voice-yan",
+            "commit": "ef522dc58459aab7846cb2528bffc3a3a0bd8286"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0"
+          }
+        }
+      ]
+    }
+  ]
+}
